@@ -1,0 +1,14 @@
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\bin\Debug\net8.0\FacadeCocina.exe
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\bin\Debug\net8.0\FacadeCocina.deps.json
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\bin\Debug\net8.0\FacadeCocina.runtimeconfig.json
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\bin\Debug\net8.0\FacadeCocina.dll
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\bin\Debug\net8.0\FacadeCocina.pdb
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\obj\Debug\net8.0\FacadeCocina.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\obj\Debug\net8.0\FacadeCocina.AssemblyInfoInputs.cache
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\obj\Debug\net8.0\FacadeCocina.AssemblyInfo.cs
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\obj\Debug\net8.0\FacadeCocina.csproj.CoreCompileInputs.cache
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\obj\Debug\net8.0\FacadeCocina.dll
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\obj\Debug\net8.0\refint\FacadeCocina.dll
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\obj\Debug\net8.0\FacadeCocina.pdb
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\obj\Debug\net8.0\FacadeCocina.genruntimeconfig.cache
+C:\Users\Navegador\source\repos\FacadeCocina\FacadeCocina\obj\Debug\net8.0\ref\FacadeCocina.dll
